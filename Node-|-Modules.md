@@ -2,7 +2,7 @@
 
 **LGML** fonctionne avec une interface nodale composée de blocs avec diverses fonctionnalités. Ces **Nodes** participent à la grande modularité du logiciel. Ces **Nodes** sont composés d’entrées et de sorties signifiés par des carrés bleus pour le son et des carrés verts pour des informations MIDI. Les **Nodes** ont chacun un **Inspector** associé ou on peut personnaliser les caractéristiques de chacun de ces modules. 
 
-## Câbles (routing des nodes)
+<h2 id="cables"> Câbles (routing des nodes) </h2>
 
 <img width="553" alt="LGML Câbles" src="https://user-images.githubusercontent.com/61836797/175042943-37af1840-1991-4e96-8e79-fc7c6a2f424b.png">
 
@@ -11,9 +11,9 @@ On créé des câbles avec la souris entre une sortie d’un **Node** et l’ent
 On peut déplacer ces câbles par drag and drop du rond bleu à leur extremité.  
 En selectionnant un câble, dans l’**Inspector** on peut router le signal à l’interieur même du câble entre les sorties et entrées des nodes correspondant. Les propriétés de chacun des nodes permettent de définire le nombre d’entrées et sorties de ceux cis (cf: Num Channels dans les Nodes)
 
-## **Audio**
+<h2 id="audio"> Audio</h2>
 
-### Audio In
+<h3 id="audioin"> Audio In </h3>
 
 Modules d’entrée de son, nombre de canaux d’entrée définissable par l’utilisateurice et un canal de sortie. Plusieurs paramètres sont également disponibles, le volume, l’activité (active ou non) et l’affichage du niveau (**RMS**). Le son analogique entre forcément par ce **node**.
 
@@ -23,7 +23,7 @@ Modules d’entrée de son, nombre de canaux d’entrée définissable par l’u
 - **Active** : active ou désactive l’audio ;
 - **RMS** : indicateur de volume.
 
-### Audio Output
+<h3 id="audiooutput"> Audio Output</h3>
 
 <img width="149" alt="Audio Out" src="https://user-images.githubusercontent.com/33526688/175061137-c808c2c8-204b-4b61-b4ed-c85425ef2f07.png">
 
@@ -34,7 +34,7 @@ Les paramètres sont également les mêmes. Le son analogique sort forcément du
 - **Active** : active ou désactive l’audio ;
 - **RMS** : indicateur de volume.
 
-### Audio Looper
+<h3 id="audiolooper">Audio Looper</h3>
 
 Le boucleur constitue une partie importante de LGML. Il permet d’enregistrer des pistes audio afin de pouvoir les boucler ou les jouer par la suite. 
 
@@ -94,7 +94,7 @@ Audio Looper Node
 - **Num beat** : Adapte la taille de la boucle à un nombre de mesures précises, sur 0 la lecture de la boucle se fait à la vitesse ou elle à été enregistrée. 
 - **Section** : Permet d'assigner la boucle à un groupe.
 
-### Sampler
+<h3 id="sampler">Sampler</h3>
 
 Le sampler permet d’échantillonner une source audio en événements sonores non quantisés et facilement déclenchables. Son **Node** est un clavier de piano. Il offre des possibilités standards comme le type de lecture [**Play Mode**] ou encore des options sur l’enveloppe (Attack, Delay, Sustain, Release). On peut également importer ou exporter les samples qui sont effectués par l’utilisateurice. 
 
@@ -120,7 +120,7 @@ Le sampler permet d’échantillonner une source audio en événements sonores n
 - **Samples Folder** : dossier de sample
 - **Export Samples** : activation de l’enregistrement des samples.
 
-### VST
+<h3 id="vst"> VST</h3>
 
 **LGML** offre la possibilité d’intégrer des **VST**s dans son interface. Tout d’abord dans les paramètres globaux, **LGML** offre la possibilité de scanner l’ensemble du disque pour trouver les VSTs **(Global Settings → VST Plugin Paths → Rescan)**. 
 
@@ -134,13 +134,13 @@ Le sampler permet d’échantillonner une source audio en événements sonores n
 - **Auto Bypass Macro** : choisi quel index de macro est bypass
 - **Auto Bypass Range** : échelle sur laquelle le VST est bypass
 
-### Mixer
+<h3 id="mixer">Mixer</h3>
 
 Une fonction simple de mixage est également mise à disposition, on y choisi le nombre d’entrées et de sorties. On peut ensuite choisir de muter les entrées ou les sorties (avec le toggle [Active]), ainsi que le gain de ces pistes. L’index permet de router une entrée vers les sorties. 
 
 <img width="213" alt="Mixer_Node" src="https://user-images.githubusercontent.com/61836797/175043623-92980ddf-9ca5-4e10-a6f6-4e80f62489fe.png">
 
-### Spat
+<h3 id="spat">Spat</h3>
 
 Dans la même philosophie que le mixer, **LGML** permet de spatialiser le son. On peut personnaliser cette interface avec un nombre d’entrées et de sorties définies. Les différents Mode permettent de définir le type de spatialisation et leur forme. Ce **node** permet de faire de la quadriphonie par exemple. 
 
@@ -155,7 +155,7 @@ Dans la même philosophie que le mixer, **LGML** permet de spatialiser le son. O
 <img width="608" alt="SPAT" src="https://user-images.githubusercontent.com/33526688/175064825-e4369df7-82e3-4bcb-b536-78a9d0d1a163.png">
     
 
-### Audio Router
+<h3 id="audiorouter">Audio Router</h3>
 
 Permet de router différentes entrées et différentes sorties ensemble avec différents groupes. 
 
@@ -168,7 +168,7 @@ Permet de router différentes entrées et différentes sorties ensemble avec dif
 - **Output** : sélection de la sortie
 - **Transition** : temps de transition entre les sorties en ms
 
-### Audio Recorder
+<h3 id="audiorecorder">Audio Recorder</h3>
 
 Permet d’enregistrer du son. On peut choisir d’enregistrer de manière synchronisée avec les différents événements du dispositif LGML. 
 
@@ -183,7 +183,7 @@ Permet d’enregistrer du son. On peut choisir d’enregistrer de manière synch
 - **Rec** : activation de l’enregistrement
 - **Is Recoding** : indicateur d’enregistrements
 
-### Audio Analysis
+<h3 id="audioanalysis">Audio Analysis</h3>
 
 Permet d’analyser le son en entrée de plusieurs manières notamment en analyse fréquentielle avec une FFT. 
 
@@ -193,9 +193,9 @@ Permet d’analyser le son en entrée de plusieurs manières notamment en analys
 - **Pitch Detection Method** : méthode de détection de la hauteur (None, MPM, YIN)
 - **Keep Values** : garde en mémoire la valeur précédente quand rien n’est détecté
 
-## **MIDI**
+<h2 id="midi"> **MIDI** </h2>
 
-### MIDI IO
+<h3 id="midiio"> MIDI IO</h3>
 
 <img width="240" alt="MIDI IO" src="https://user-images.githubusercontent.com/33526688/175059283-c3d45b84-c7f9-48d1-a3da-adf476ab0baf.png">
 
@@ -209,13 +209,13 @@ Permet d’analyser le son en entrée de plusieurs manières notamment en analys
 - **Send clock** : Envoie une donnée de Clock à l'appareil MIDI connecté.
 
 
-### MIDI Looper
+<h3 id="midilooper">MIDI Looper</h3>
 
 **LGML** propose également un Looper MIDI fonctionnant de la même manière que l’**Audio Looper** tant au niveau de l’organisation que de l’interface mais bouclant des signaux midi. 
 
 <img width="378" alt="MidiLooper_Node" src="https://user-images.githubusercontent.com/61836797/175044971-65bcbf14-2d09-4d40-bfcd-4a78e7936219.png">
 
-## **Container**
+<h2 id="container">**Container**</h2>
 
 Le Container permet d’optimiser l’affichage et de créer ses propres **Nodes** personnalisés à partir des fonctions décrites précédemment. 
 
