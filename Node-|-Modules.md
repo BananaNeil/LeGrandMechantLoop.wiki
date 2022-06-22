@@ -96,12 +96,12 @@ Audio Looper Node
 
 ### Sampler
 
-Le sampler permet d’échantillonner une source audio en éventements sonores non quantisés et facilement déclenchables. Son **Node** est un clavier de piano. Il offre des possibilités standards comme le type de lecture [**Play Mode**] ou encore des options sur l’enveloppe (Attack, Delay, Sustain, Release). On peut également importer ou exporter les samples qui sont effectués par l’utilisateurice. 
+Le sampler permet d’échantillonner une source audio en événements sonores non quantisés et facilement déclenchables. Son **Node** est un clavier de piano. Il offre des possibilités standards comme le type de lecture [**Play Mode**] ou encore des options sur l’enveloppe (Attack, Delay, Sustain, Release). On peut également importer ou exporter les samples qui sont effectués par l’utilisateurice. 
 
 <img width="261" alt="Sampler" src="https://user-images.githubusercontent.com/61836797/175043366-1af689ac-3106-4cc1-b5d2-760e65f56895.png">
 
 
-- **Num Channels** : nombre de canal utilisé pour l’enregistrement et le jeu.
+- **Num Channels** : nombre de canaux utilisés pour l’enregistrement et le jeu.
 - **Monitor** : moniteur d’entrée audio.
 - **Play Mode** : comment les samples sont traités (Hit Loop, Hit One Shot, Peek Continuous, Keep Hold).
 - **Auto Key** : défini si le déclenchement d’une note non enregistrée se fait à partir de la note enregistrée la plus proche ou non.
@@ -126,8 +126,8 @@ Le sampler permet d’échantillonner une source audio en éventements sonores n
 
 <img width="211" alt="VST" src="https://user-images.githubusercontent.com/33526688/175062667-39e3c6ed-3efd-4cc7-9a9b-7a3a001aa94c.png">
 
-- **Audio Input** : choisi le nombre d’entrée audio
-- **Audio Output** : choisi le nombre de sortie audio
+- **Audio Input** : choisi le nombre d’entrées audio
+- **Audio Output** : choisi le nombre de sorties audio
 - **VST** : sélection du VST voulu
 - **Preset** : sélection du preset
 - **Num Macros** : sélection du nombre de macro pour ce vst
@@ -136,13 +136,13 @@ Le sampler permet d’échantillonner une source audio en éventements sonores n
 
 ### Mixer
 
-Une fonction simple de mixage est également mise à disposition, on y choisi le nombre d’entrée et de sortie. On peut ensuite choisir de muter les entrées ou les sorties (avec le toggle [Active]), ainsi que le gain de ces pistes. L’index permet de router une entrée vers les sorties. 
+Une fonction simple de mixage est également mise à disposition, on y choisi le nombre d’entrées et de sorties. On peut ensuite choisir de muter les entrées ou les sorties (avec le toggle [Active]), ainsi que le gain de ces pistes. L’index permet de router une entrée vers les sorties. 
 
 <img width="213" alt="Mixer_Node" src="https://user-images.githubusercontent.com/61836797/175043623-92980ddf-9ca5-4e10-a6f6-4e80f62489fe.png">
 
 ### Spat
 
-Dans la même philosophie que le mixer, **LGML** permet de spatialiser le son. On peut personnaliser cette interface avec un nombre d’entrée et de sortie définies. Les différents Mode permettent de définir le type de spatialisation et leur forme. Ce **node** permet de faire de la quadriphonie par exemple. 
+Dans la même philosophie que le mixer, **LGML** permet de spatialiser le son. On peut personnaliser cette interface avec un nombre d’entrées et de sorties définies. Les différents Mode permettent de définir le type de spatialisation et leur forme. Ce **node** permet de faire de la quadriphonie par exemple. 
 
 - **Audio Input** : nombre d’entrées
 - **Audio Output** : nombre de sorties
@@ -161,9 +161,6 @@ Permet de router différentes entrées et différentes sorties ensemble avec dif
 
 <img width="239" alt="AUDIO ROUTER" src="https://user-images.githubusercontent.com/33526688/175064926-f4971f81-5548-446d-a0dc-cf9e195ac57c.png">
 
-
-Audio Router Inspector et Node
-
 - **Audio Inputs** : nombre d’entrées audio
 - **Audio Outputs** : nombre de sortie audio
 - **Channels Per Group** : nombre de channel par groupe
@@ -173,11 +170,9 @@ Audio Router Inspector et Node
 
 ### Audio Recorder
 
-Permet d’enregistrer du son. On peut choisir d’enregistrer de manière synchroniser avec les différents événements du dispositif LGML. 
+Permet d’enregistrer du son. On peut choisir d’enregistrer de manière synchronisée avec les différents événements du dispositif LGML. 
 
 <img width="214" alt="AUDIO RECORDER" src="https://user-images.githubusercontent.com/33526688/175065025-94a7e25a-99c0-4f70-9852-0e50027e0225.png">
-
-Recorder Inspector et Node
 
 - **Audio Inputs** : nombre d’entrées
 - **Rec Folder** : dossier du fichier
@@ -193,8 +188,6 @@ Recorder Inspector et Node
 Permet d’analyser le son en entrée de plusieurs manières notamment en analyse fréquentielle avec une FFT. 
 
 <img width="224" alt="AUDIO ANALISYS" src="https://user-images.githubusercontent.com/33526688/175065115-841b2d50-d7a3-4e63-bb59-0ae1fc5a00bf.png">
-
-Audio Analysis Inspector et Node
 
 - **Activity Treshold** : threshold de détection d’activité
 - **Pitch Detection Method** : méthode de détection de la hauteur (None, MPM, YIN)
@@ -236,4 +229,4 @@ Une fois le **Container** créé on peut cliquer sur le bouton bleu avec un clé
 <img width="496" alt="Containeer_Contenu" src="https://user-images.githubusercontent.com/61836797/175045033-c52c3e14-a40c-478f-a773-4f495ccb2d1f.png">
 
 
-Par exemple dans l’image ci-dessus on a créer une entrée et sortie audio. La sortie du **Container** sera l’**Audio Out**.
+Par exemple dans l’image ci-dessus on a créé une entrée et sortie audio. La sortie du **Container** sera l’**Audio Out**.
