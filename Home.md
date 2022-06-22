@@ -15,7 +15,7 @@
 <li>Presetable</li>
 </ul>
 <h2 id="environnement">Environnement de travail</h2>
-![](https://user-images.githubusercontent.com/61836797/175000361-0f69f44d-0898-4a06-bf40-9cad01532172.jpg)
+<p><img src="https://user-images.githubusercontent.com/61836797/175000361-0f69f44d-0898-4a06-bf40-9cad01532172.jpg" alt="Vue générale"></p>
 <h1 id="configuration">Configuration générale</h1>
 <h2 id="preferences">Preferences</h2>
 <p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fc397ece-584a-473a-9670-5c7ce00edf25/Preferences.png" alt="Preferences.png"></p>
