@@ -110,14 +110,14 @@ La plupart des variables, items et paramètres de LGML ont une description inter
 
 
 
-<h3 id="clicdroit" Options au clic droit </h3>
+<h3 id="clicdroit"> Options au clic droit </h3>
 
 En général, dans le logiciel, il est bon d'essayer de faire un clic droit pour voir s'il y a plus d'options. Par exemple, un clic droit sur un paramètre dans l'**Inspector** te permettra d'avoir des options étendues à son sujet. Tu peux modifier sa plage de valeurs [set range] (si c'est autorisé pour le paramètre), l'envoyer au **Dashboard**, copier son script ou son adresse de contrôle OSC.. Tu peux aussi choisir la manière de contrôler un paramètre [control mode] et ainsi faire référence à une variable extérieure
 
 <img width="316" alt="raccourcis clic droit" src="https://user-images.githubusercontent.com/61836797/175037831-0321a5ed-c6f4-436c-b5d7-b5c5a82fbac0.gif">
 
 
-<h3 id="raccourciscommuns" Raccourcis communs </h3>
+<h3 id="raccourciscommuns"> Raccourcis communs </h3>
 
 Des raccourcis par défaut sont définis dans LGML. Tu peux y accéder et les personnaliser à tout moment dans **(Menu → File → Preference)** puis **Key Mapping** dans l’**Inspector**
 
