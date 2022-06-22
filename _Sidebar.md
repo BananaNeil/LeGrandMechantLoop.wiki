@@ -19,11 +19,27 @@
   * **[⚙️ Dashboard Settings](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#dashboard)**
   * **[⚙️ Custom Definition](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#customdefinition)**
   * **[⚙️ Audio Settings](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#audiosettings)**
-## Nodes
+* **[⚙️ Raccourcis / Astuces](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Survol item info](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Option au clic droit](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Raccourcis communs](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
 
-* Audio
-  * Audio In
+## Nodes Modules
 
+* **[⚙️ Audio](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Audio In](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Audio Output](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Audio Looper](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Sampler](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ VST](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Mixer](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Spat](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Audio Rooter](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Audio Recorder](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Audio Analysis](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+* **[⚙️ MIDI](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ MIDI IO](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ MIDI Looper](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
 ## 👨‍🎓️ Main
 
 * **[👥 Background games redeemer](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Background-games-redeemer)**
