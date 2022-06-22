@@ -2,10 +2,10 @@
 
 * **[🏡 Pour commencer](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home)**
   * **[💬 Philosophie](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Philosophie)**
-  * **[🔧 Spécifications](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Specifications)**
-  * **[⚙️ Environnement de travail](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#environnement)**  **(start here)**
+  * **[ℹ️ Spécifications](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Specifications)**
+  * **[💼 Environnement de travail](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#environnement)**  **(start here)**
 
-## Configuration générale
+## ⚙️ Configuration générale
 * **[⚙️ Préférences](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#preferences)**
   * **[⚙️ Startup & Update](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#startup)**
   * **[⚙️ Interface](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#interface)**
