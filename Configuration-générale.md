@@ -27,7 +27,7 @@ Le menu de réglages des préférences est accessible via **(Menu → File → P
 - **Front size :** Réglage de la police.
 - **Help language :** Langue de l’aide (complète en anglais - en devenir pour les autres choix)
 
-### Save and load
+<h3 id="save"> Save and load </h3>
 
 - **Enable auto-save** : Si coché un fichier de backup sera sauvegardé toutes les 5 minutes.
 - **Auto-save count** : Nombre de fichiers de backup en tampon.
@@ -37,23 +37,23 @@ Le menu de réglages des préférences est accessible via **(Menu → File → P
 - **Test crash :** Simule un crash **(attention)**
 - **Save logs :** si coché, créer un fichier contenant les informations du **logger**
 
-### Editing
+<h3 id="editing"> Editing </h3>
 
 - **Ask before removing items :** Une confirmation sera demandée avant chaque suppression d’item.
 - **Default easing :**  Mode de transition par défaut lors de la création d’un nouveau point sur une courbe.
 
-### OSC remote control
+<h3 id="osc"> OSC remote control </h3>
 
 L’interupteur permet d’activer ou non le contrôle de **LGML** de manière extérieure.
 
 - **Local Port** permet de régler le canal de communication.
 - **Log Incoming** et **Log Outcoming** permettent d’afficher les données entrantes et sortantes dans le **Logger**.
 
-### Key Mappings
+<h3 id="keymappings"> Key Mappings </h3>
 
 Cette fenêtre permet de modifier les raccourcis clavier, des données sont implémentées par défauts.
 
-### VST plug-in Paths
+<h3 id="vst"> VST plug-in Paths </h3>
 
 Permet de choisir les différentes sortes de **plug-in** acceptés dans **LGML**
 
@@ -63,7 +63,7 @@ Permet de choisir les différentes sortes de **plug-in** acceptés dans **LGML**
 - **Path** : Permet de pointer un dossier de plugins à scaner
 - **(+)** : Permet d’ajouter un dossier de plugins à scaner
 
-## Project Settings…
+<h2 id="projectsettings> Project Settings…</h2>
 
 <img width="316" alt="project settings" src="https://user-images.githubusercontent.com/61836797/175037150-e4762cf9-776c-4580-8987-94d70815cdd0.png">
 
@@ -74,7 +74,7 @@ Le menu de réglages des préférences liées au projet est accessible via **(Me
 - **Save layout in file** : Si coché, le **Layout** du projet est sauvegardé dans le projet.
 - **Unlock only once** : si coché, le mot de passe d’accès pour le **Dashboard** n’est demandé qu’une fois par session.
 
-### Dashboard Settings
+<h3 id="dashboard" Dashboard Settings </h3>
 
 - **Show Dashboard on startup** : Affiche le **Dashboard** au démarrage de la session
 - **Click to select an element** : sélection du **Dashboard** qui s’affiche au démarrage, cette option n’est disponible que si la première option **[Show Dashboard on startup]** est activée.
@@ -82,7 +82,7 @@ Le menu de réglages des préférences liées au projet est accessible via **(Me
 - **Server Port** : Définie le port local pour accéder au **Dashboard** via un appareil externe.
 - **Defaults Values :** Réglages des valeurs d’affichage du **Dashboard** (taille des blocs, couleurs…), des valeurs par défault sont implémentées. Pour les modifier il faut activer l’interupteur correspondant à la valeur que l’on souhaite modifier.
 
-### Custom Definition
+<h3 id="customdefinition"> Custom Definition </h3>
 
 Permet de créer des valeurs de **Range** prédéfinis. On peut ensuite les appliquer à différents paramètres en faisant **(clique droit → set range).** 
 
@@ -90,7 +90,7 @@ Des valeurs sont implémentées par défaut (0 :1 ; -1 :1 ; 0 : 180 ; -180 : 180
 <img width="316" alt="custom settings" src="https://user-images.githubusercontent.com/61836797/175037351-b72b18dd-99e4-4111-9112-bd0f6b23fdb8.png">
 
 
-### Audio Settings
+<h3 id="audiosettings>Audio Settings</h3>
 
 - **Output** : Reglage de la sortie audio.
 - **Test** : Envoie un signal sonore afin de tester la sortie audio.
@@ -100,9 +100,9 @@ Des valeurs sont implémentées par défaut (0 :1 ; -1 :1 ; 0 : 180 ; -180 : 180
 - **Sample rate** : Réglage de la fréquence d’échantillonage.
 - **Audio buffer size** : Réglage de la taille de la mémoire tampon.
 
-## Raccourcis / Astuces
+<h2 id="raccourcis"> Raccourcis / Astuces </h2>
 
-### Survol item info
+<h3 id="survol"> Survol item info </h3>
 
 La plupart des variables, items et paramètres de LGML ont une description interne au logiciel. Pour l’afficher, il suffit de survoler l’objet avec sa souris.
 
@@ -110,14 +110,14 @@ La plupart des variables, items et paramètres de LGML ont une description inter
 
 
 
-### Options au clic droit
+<h3 id="clicdroit" Options au clic droit </h3>
 
 En général, dans le logiciel, il est bon d'essayer de faire un clic droit pour voir s'il y a plus d'options. Par exemple, un clic droit sur un paramètre dans l'**Inspector** te permettra d'avoir des options étendues à son sujet. Tu peux modifier sa plage de valeurs [set range] (si c'est autorisé pour le paramètre), l'envoyer au **Dashboard**, copier son script ou son adresse de contrôle OSC.. Tu peux aussi choisir la manière de contrôler un paramètre [control mode] et ainsi faire référence à une variable extérieure
 
 <img width="316" alt="raccourcis clic droit" src="https://user-images.githubusercontent.com/61836797/175037831-0321a5ed-c6f4-436c-b5d7-b5c5a82fbac0.gif">
 
 
-### Raccourcis communs
+<h3 id="raccourciscommuns" Raccourcis communs </h3>
 
 Des raccourcis par défaut sont définis dans LGML. Tu peux y accéder et les personnaliser à tout moment dans **(Menu → File → Preference)** puis **Key Mapping** dans l’**Inspector**
 
