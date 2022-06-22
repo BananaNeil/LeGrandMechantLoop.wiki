@@ -26,53 +26,24 @@
 
 ## Nodes Modules
 
-* **[⚙️ Audio](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Audio In](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Audio Output](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Audio Looper](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Sampler](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ VST](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Mixer](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Spat](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Audio Rooter](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Audio Recorder](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ Audio Analysis](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-* **[⚙️ MIDI](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ MIDI IO](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-  * **[⚙️ MIDI Looper](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
-## 👨‍🎓️ Main
+* **[⚙️ Audio](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Audio In](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Audio Output](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Audio Looper](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Sampler](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ VST](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Mixer](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Spat](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Audio Rooter](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Moduless)**
+  * **[⚙️ Audio Recorder](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ Audio Analysis](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+* **[⚙️ MIDI](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ MIDI IO](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+  * **[⚙️ MIDI Looper](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+* **[⚙️ Container](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
 
-* **[👥 Background games redeemer](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Background-games-redeemer)**
-* **[📢 Commands](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Commands)**
-* **[🛠️ Compatibility](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compatibility)**
-* **[📋 Management](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Management)**
-* **[⏱️ Performance](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Performance)**
-* **[📡 Remote communication](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Remote-communication)**
-* **[👪 Steam Family Sharing](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Steam-Family-Sharing)**
-* **[🔄 Trading](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Trading)**
+## View
 
+* **[⚙️ Layout](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+* **[⚙️ Panel](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
 
-## 🧙 Advanced
-
-* **[⌨️ Command-line arguments](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Command-line-arguments)**
-* **[🚧 Deprecation](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Deprecation)**
-* **[🐳 Docker](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Docker)**
-* **[🤔 Extended FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Extended-FAQ)**
-* **[🚀 High-performance setup](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/High-performance-setup)**
-* **[🔗 IPC](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/IPC)**
-* **[🌐 Localization](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Localization)**
-* **[📝 Logging](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Logging)**
-* **[💾 Low-memory setup](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Low-memory-setup)**
-* **[🔌 Plugins](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Plugins)**
-* **[🔐 Security](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Security)**
-* **[🧩 SteamTokenDumperPlugin](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/SteamTokenDumperPlugin)**
-* **[📦 Third-party](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Third-party)**
-* **[📵 Two-factor authentication](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Two-factor-authentication)**
-
-
-## 👷 Developers
-
-* **[🏗️ Compilation](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compilation)**
-* **[🤝 Contributing guidelines](https://github.com/JustArchiNET/ArchiSteamFarm/blob/main/.github/CONTRIBUTING.md)**
-* **[⚖️ License](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/License)**
-* **[🏭 Release cycle](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Release-cycle)**
