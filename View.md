@@ -52,7 +52,7 @@ Tu peux trouver la liste de tes modules. Ce panneaux est pratique pour naviguer 
 
 Vue spatiale de tes **Nodes** permettant de les déplacer dans l’espace et tisser les liens entres eux. Cette section te permettra de créer tes propres règles d’interactions pour avoir un contrôle temps-réel de ton système. Pour cela, tu peux maintenir le clic gauche sur une poignée à l’extrémité d’un module et relier une autre poignée en respectant le type de lien (poignée verte = data | poignée bleue = audio)
 
-<img width="843" alt="Nodes 2D view" src="https://user-images.githubusercontent.com/61836797/175047794-67e27da5-6b6f-4bcc-a7c1-35ce1445303a.gif">
+<img width="343" alt="Nodes 2D view" src="https://user-images.githubusercontent.com/61836797/175047794-67e27da5-6b6f-4bcc-a7c1-35ce1445303a.gif">
 
 
 Pour modifier la taille d’un module, tu peux maintenir le clic sur les 3 petits traits en bas d’un module puis te déplacer dans l’espace
@@ -65,7 +65,7 @@ Pour activer ou désactiver le module, tu peux appuyer sur le bouton en haut à 
 
 Ce **panel** te permet de contrôler le temps dans ta composition :
 
-<img width="843" alt="View transport" src="https://user-images.githubusercontent.com/61836797/175047941-05a63ff9-ceb3-49ed-a6fd-7b33c8ad96e7.jpg">
+<img width="343" alt="View transport" src="https://user-images.githubusercontent.com/61836797/175047941-05a63ff9-ceb3-49ed-a6fd-7b33c8ad96e7.jpg">
 
 
 - Quantisation (liste déroulante) : te permet de choisir si les loops se calent sur un paramètre ou non:
@@ -82,7 +82,7 @@ Ce **panel** te permet de contrôler le temps dans ta composition :
 
 ## Presets
 
-<img width="843" alt="presets" src="https://user-images.githubusercontent.com/61836797/175048172-052dee50-b28c-4f68-9d36-ffb238ee05e0.jpg">
+<img width="343" alt="presets" src="https://user-images.githubusercontent.com/61836797/175048172-052dee50-b28c-4f68-9d36-ffb238ee05e0.jpg">
 
 
 Les **presets** te permettent d’enregistrer l’état de tes **modules** et leurs paramètres à un instant puis de les appeler à tout autre moment. Pour en créer un, clique sur (+) en haut à droite du pannel.
@@ -210,7 +210,7 @@ La grande force de **LGML** est également sont interactivité via le protocole 
 
 ## Inspector (Éditeur de propriétés)
 
-<img width="843" alt="View inspector" src="https://user-images.githubusercontent.com/61836797/175049095-e4be46a8-c1f7-4a2e-be07-5a603c4fd3c7.jpg">
+<img width="343" alt="View inspector" src="https://user-images.githubusercontent.com/61836797/175049095-e4be46a8-c1f7-4a2e-be07-5a603c4fd3c7.jpg">
 
 
 L'**inspector** est ton panneau principal de paramétrage, tu vas y passer un paquet de temps ! Toutes les propriété de chaque objet sélectionné est affiché en détails dans ce panneau. 
@@ -218,7 +218,7 @@ Si tu sélectionnées un autre objet, alors l'affichage dans ce panneau changer 
 
 ## Outliner
 
-<img width="843" alt="Outliner" src="https://user-images.githubusercontent.com/61836797/175049226-18bf3ecb-0c4e-46a8-9d45-6414ec5aed41.jpg">
+<img width="343" alt="Outliner" src="https://user-images.githubusercontent.com/61836797/175049226-18bf3ecb-0c4e-46a8-9d45-6414ec5aed41.jpg">
 
 
 L’**Outliner** te permet d’accéder à l’arborescence de ta session **LGML** avec tous les détails et variable de ta session. 
