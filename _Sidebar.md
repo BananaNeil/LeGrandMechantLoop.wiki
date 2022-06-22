@@ -63,8 +63,8 @@
   * **[⚠️ Warnings](https://github.com/benkuper/LeGrandMechantLoop/wiki/View#warnings)**
   * **[🆘 Help](https://github.com/benkuper/LeGrandMechantLoop/wiki/View#help)**
 
-## 💻 Scripting
-## ©️ Crédits
+## 💻 Scripting (en cours)
+## [©️ Crédits](https://github.com/benkuper/LeGrandMechantLoop/wiki/Cr%C3%A9dits)
 ## [📜 Histoire](https://github.com/benkuper/LeGrandMechantLoop/wiki/Histoire)
 ## [👁️‍🗨️ Licence](https://github.com/benkuper/LeGrandMechantLoop/wiki/Licence)
 
