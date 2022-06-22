@@ -2,7 +2,8 @@
 
 ## Preferences
 
-(Affichée dans l’**Inspector)** </br>
+(Affichée dans l’**Inspector)**
+
 <img width="702" alt="Preferences" src="https://user-images.githubusercontent.com/61836797/175036995-51f6fbba-98ea-4194-aba3-0c90f6345884.png">
 
 
@@ -63,6 +64,7 @@ Permet de choisir les différentes sortes de **plug-in** acceptés dans **LGML**
 - **(+)** : Permet d’ajouter un dossier de plugins à scaner
 
 ## Project Settings…
+
 <img width="316" alt="project settings" src="https://user-images.githubusercontent.com/61836797/175037150-e4762cf9-776c-4580-8987-94d70815cdd0.png">
 
 
@@ -103,6 +105,7 @@ Des valeurs sont implémentées par défaut (0 :1 ; -1 :1 ; 0 : 180 ; -180 : 180
 ### Survol item info
 
 La plupart des variables, items et paramètres de LGML ont une description interne au logiciel. Pour l’afficher, il suffit de survoler l’objet avec sa souris.
+
 <img width="316" alt="survol" src="https://user-images.githubusercontent.com/61836797/175037662-61f81a30-84a8-44e3-97f9-4786194362bc.gif">
 
 
