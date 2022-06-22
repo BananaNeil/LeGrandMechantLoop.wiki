@@ -1,9 +1,18 @@
 ## 👨‍🏫 Base
 
 * **[🏡 Pour commencer](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home)**
-  * **[🔧 Philosophie](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Philosophie)**
-* **[💬 FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/FAQ)**
-* **[⚙️ Setting up](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Setting-up)** **(start here)**
+  * **[💬 Philosophie](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Philosophie)**
+  * **[🔧 Spécifications](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Specifications)**
+  * **[⚙️ Environnement de travail](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#environnement)**
+* **[⚙️ Configuration générale](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#configuration)**
+  * **[⚙️ Préférences](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#preferences)**
+  * **[⚙️ Startup & Update](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#startup)**
+  * **[⚙️ Interface](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#interface)**
+  * **[⚙️ Save & load](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#save)**
+  * **[⚙️ Editing](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#editing)**
+  * **[⚙️ OSC Remote Control](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#osc)**
+  * **[⚙️ Key Mappings](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#keymappings)**
+  * **[⚙️ VST Plug-in Paths](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#vst)** **(start here)**
 
 ## Nodes
 
