@@ -85,14 +85,14 @@ Audio Looper Node
 
 - **Gain** : Volume de la track
 - **Active** : Mute ou non la track
-- **State** : Etat de la track (Iddle - will record - recording - finish record)
-- **Record** : Pour demarer un enregistrement
+- **State** : État de la track (Iddle - will record - recording - finish record)
+- **Record** : Pour demarrer un enregistrement
 - **Play** : Lecture de la track
 - **Stop** : Arrêt de lecture de la track
-- **Clear** : Suprime le contenu de la track
-- **Current Beat** :
-- **Current Bar** :
-- **Progression** :
+- **Clear** : Supprime le contenu de la track
+- **Current Beat** : Beat courant pendant la lecture du sample
+- **Current Bar** : Mesure courante pendant la lecture de la boucle
+- **Progression** : Progression temporelle du sample
 - **Num beat** :
 - **Section** :
 
