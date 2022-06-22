@@ -38,8 +38,7 @@ Les paramètres sont également les mêmes. Le son analogique sort forcément du
 
 Le boucleur constitue une partie importante de LGML. Il permet d’enregistrer des pistes audio afin de pouvoir les boucler ou les jouer par la suite. 
 
-<img width="312" alt="AudioLooper_Node" src="https://user-images.githubusercontent.com/61836797/175043243-2e11aaf4-6bb8-4f00-af93-6f07af6e63ad.png">
-
+<img width="373" alt="AUDIO LOOPER" src="https://user-images.githubusercontent.com/33526688/175062363-9c30ae78-18df-4729-9654-292e07686979.png">
 
 Audio Looper Node
 
@@ -125,10 +124,7 @@ Le sampler permet d’échantillonner une source audio en éventements sonores n
 
 **LGML** offre la possibilité d’intégrer des **VST**s dans son interface. Tout d’abord dans les paramètres globaux, **LGML** offre la possibilité de scanner l’ensemble du disque pour trouver les VSTs **(Global Settings → VST Plugin Paths → Rescan)**. 
 
-<img width="656" alt="VST_Node" src="https://user-images.githubusercontent.com/61836797/175043470-7a55461d-4817-4559-bbcc-f3eaccad9100.png">
-
-
-VST Inspector et Caption
+<img width="211" alt="VST" src="https://user-images.githubusercontent.com/33526688/175062667-39e3c6ed-3efd-4cc7-9a9b-7a3a001aa94c.png">
 
 - **Audio Input** : choisi le nombre d’entrée audio
 - **Audio Output** : choisi le nombre de sortie audio
