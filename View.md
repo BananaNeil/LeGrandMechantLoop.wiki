@@ -28,7 +28,7 @@ Les **Panels** sont les différents tableaux de travail présents dans le logici
 
 - Pour afficher un **Panel**, il faut aller dans **(Menu → View)**, on y retrouve la liste des différents panels.
     
-<img width="263" alt="panels" src="https://user-images.githubusercontent.com/61836797/175047367-c0e7e3e4-66fe-40cb-adca-7670c715997f.png">
+<img width="263" alt="panels" src="https://user-images.githubusercontent.com/61836797/175047367-c0e7e3e4-66fe-40cb-adca-7670c715997f.png"
 
     
 - Pour supprimer un **panel**, tu peux cliquer sur la croix rouge à droite de son nom.
