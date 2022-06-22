@@ -65,6 +65,6 @@
 
 ## 💻 Scripting
 ## ©️ Crédits
-## 📜 Histoire
+## [📜 Histoire](https://github.com/benkuper/LeGrandMechantLoop/wiki/Histoire)
 ## [👁️‍🗨️ Licence](https://github.com/benkuper/LeGrandMechantLoop/wiki/Licence)
 
