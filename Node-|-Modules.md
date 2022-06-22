@@ -93,8 +93,8 @@ Audio Looper Node
 - **Current Beat** : Beat courant pendant la lecture du sample
 - **Current Bar** : Mesure courante pendant la lecture de la boucle
 - **Progression** : Progression temporelle du sample
-- **Num beat** :
-- **Section** :
+- **Num beat** : Adapte la taille de la boucle à un nombre de mesures précises, sur 0 la lecture de la boucle se fait à la vitesse ou elle à été enregistrée. 
+- **Section** : Permet d'assigner la boucle à un groupe.
 
 ### Sampler
 
