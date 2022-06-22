@@ -3,8 +3,22 @@
 * **[🏡 Pour commencer](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home)**
   * **[💬 Philosophie](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Philosophie)**
   * **[🔧 Spécifications](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Specifications)**
-  * **[⚙️ Environnement de travail](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#environnement)** **(start here)**
+  * **[⚙️ Environnement de travail](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#environnement)**  **(start here)**
 
+## Configuration générale
+* **[⚙️ Préférences](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#preferences)**
+  * **[⚙️ Startup & Update](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#startup)**
+  * **[⚙️ Interface](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#interface)**
+  * **[⚙️ Save & load](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#save)**
+  * **[⚙️ Editing](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#editing)**
+  * **[⚙️ OSC Remote Control](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#osc)**
+  * **[⚙️ Key Mappings](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#keymappings)**
+  * **[⚙️ VST Plug-in Paths](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#vst)**
+* **[⚙️ Project Settings...](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Project Settings](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#projectsettings)**
+  * **[⚙️ Dashboard Settings](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#dashboard)**
+  * **[⚙️ Custom Definition](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#customdefinition)**
+  * **[⚙️ Audio Settings](https://github.com/benkuper/LeGrandMechantLoop/wiki/Configuration-g%C3%A9n%C3%A9rale#audiosettings)**
 ## Nodes
 
 * Audio
