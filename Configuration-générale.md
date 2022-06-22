@@ -2,7 +2,7 @@
 
 ## Preferences
 
-(Affichée dans l’**Inspector)**
+(Affichée dans l’**Inspector)** </br>
 <img width="702" alt="Preferences" src="https://user-images.githubusercontent.com/61836797/175036995-51f6fbba-98ea-4194-aba3-0c90f6345884.png">
 
 
