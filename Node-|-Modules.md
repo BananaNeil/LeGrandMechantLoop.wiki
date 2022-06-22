@@ -221,10 +221,17 @@ Audio Analysis Inspector et Node
 
 ### MIDI IO
 
-**Node** permettant un interfaçage MIDI
-(DECRIRE + CHANGER IMAGE)
+<img width="240" alt="MIDI IO" src="https://user-images.githubusercontent.com/33526688/175059283-c3d45b84-c7f9-48d1-a3da-adf476ab0baf.png">
 
-<img width="598" alt="MidiIO_Node" src="https://user-images.githubusercontent.com/61836797/175044918-de2800d0-5a9b-4f8e-be3b-877e256126c3.png">
+**Node** permettant un interfaçage MIDI avec des appareils externes.
+**MIDI device** : Le réglage des entrées MIDI **IN** et **OUT** permet de sélectionner l'outil avec lequel on veut communiquer en MIDI.
+**Pedal Sustain** : Si coché, le MIDI CC 64 sera interprété comme une donnée de sustain.
+**Force sustain** : Si coché, le sustain sera déterminé manuellement.
+**Force note offs on enable** : Coupe toutes les données de note MIDI lors d'un changement d'état.
+**Log incoming** messages : Affiche les données MIDI entrantes dans le **Logger**.
+**Auto Feedback** : Envoie les messages MIDI entrants à l'Output. 
+**Send clock** : Envoie une donnée de Clock à l'appareil MIDI connecté.
+
 
 ### MIDI Looper
 
