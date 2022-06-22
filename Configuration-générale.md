@@ -125,8 +125,7 @@ Pour renommer un objet/module/preset : double cliques sur son nom
 
 <html>
 <body>
-<!--StartFragment--><h1></h1>
-<h1></h1>
+<!--StartFragment-->
 
 
 Raccourci | Description
