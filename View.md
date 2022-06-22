@@ -22,7 +22,7 @@ La fonction **Lock Panel** présente dans le menu déroulant **View** te permett
 
 Pour afficher **LGML** en plein écran : **(Menu →View → Toggle Full Screen)** ou **F11**
 
-# Panels
+<h1 id="panels"> Panels </h1>
 
 Les **Panels** sont les différents tableaux de travail présents dans le logiciel, ils ont tous une fonction particulière et sont modulables.
 
@@ -39,14 +39,14 @@ Les **Panels** sont les différents tableaux de travail présents dans le logici
 <img width="319" alt="Onglets" src="https://user-images.githubusercontent.com/61836797/175047417-afb56f78-b879-4063-a0da-ed9c779032e8.png">
 
 
-## Nodes (List View)
+<h2 id="nodeslist">Nodes (List View)</h2>
 
 Tu peux trouver la liste de tes modules. Ce panneaux est pratique pour naviguer rapidement entre tes différents modules et afficher leur **Inspector** et position dans le **Panel Node** (2D View) en faisant un clic gauche dessus
 
 <img width="302" alt="Node list view" src="https://user-images.githubusercontent.com/61836797/175047493-fc3bd994-2eed-4bd6-8109-20f9cccd8606.png">
 
 
-## Nodes (2D View)
+<h2 id="nodes2d"> Nodes (2D View)</h2>
 
 <img width="843" alt="Nodes 2D view" src="https://user-images.githubusercontent.com/61836797/175047678-5f23507f-8940-4108-84ec-98261bd3e057.png">
 
@@ -61,7 +61,7 @@ Pour gagner en visibilité, tu peux réduire le module en cliquant sur le symbol
 
 Pour activer ou désactiver le module, tu peux appuyer sur le bouton en haut à gauche du module.
 
-## Transport
+<h2 id="transport">Transport</h2>
 
 Ce **panel** te permet de contrôler le temps dans ta composition :
 
@@ -80,7 +80,7 @@ Ce **panel** te permet de contrôler le temps dans ta composition :
 - **BPM** : choix du tempo
 - Métrique (carrés en bas à droite) : choix de la métrique de la composition
 
-## Presets
+<h2 id="presets">Presets</h2>
 
 <img width="343" alt="presets" src="https://user-images.githubusercontent.com/61836797/175048172-052dee50-b28c-4f68-9d36-ffb238ee05e0.jpg">
 
@@ -117,7 +117,7 @@ Tu peux aussi créer des **sub-preset** à l’intérieur des presets en cliquan
 
 **Transitions :  (TODO)**
 
-## Mappings
+<h2 id="mappings"> Mappings</h2>
 
 Les différents mapping permettent d’interface ton dispositif LGML avec d’autres logiciel ou contrôleur. 
 
@@ -154,7 +154,7 @@ Ce mapping permet de créer des connections et des échanges de variables dans L
 - **Outside Behaviour** : défini le comportement du mapping quand la valeur d’entrée est en dehors de l’échelle.
 - **Boolean Behaviour** : défini le comportement du mapping quand la cible est un booléen (Vrai ou Faux), Non-Zéro signifie que tout ce qui est positif est **true**.
 
-**Mapping Macro** :
+<h2 id="mappingmacro">Mapping Macro :</h2>
 
 <img width="511" alt="Mapping_macro" src="https://user-images.githubusercontent.com/61836797/175048738-b161b33d-6615-4af4-9956-9546f1ec02f7.png">
 
@@ -168,11 +168,11 @@ On peut choisir une valeur à mapper sur une cible dans LGML.
 - **Outside Behaviour** : défini le comportement du mapping quand la valeur d’entrée est en dehors de l’échelle.
 - **Boolean Behaviour** : défini le comportement du mapping quand la cible est un booléen (Vrai ou Faux), Non-Zéro signifie que tout ce qui est positif est **true**.
 
-## Interfaces
+<h2 id="interfaces">Interfaces</h2>
 
 **LGML** donne la possibilité d’interagir avec des systèmes extérieur et d’autres protocoles grâce à des modules contrôleurs appelés Interfaces.  
 
-### **MIDI**
+<h3 id="midi">MIDI</h3>
 
 LGML peut communiquer avec différents systèmes notamment avec le protocole MIDI. Ce système permet de faire les mapping correspondant aux types de contrôles matériel voulu par l’utilisateurice.  
 
@@ -194,7 +194,7 @@ Tu peux même envoyer des données MIDI sur un autre ordinateur à travers le r�
 - Sur MacOS, tu peux activée "Réseau MIDI" dans le panneau "Studio MIDI"
 - Sur Windows, tu peux utiliser **[[rtpMIDI](http://www.tobias-erichsen.de/software/rtpmidi.html)](http://www.tobias-erichsen.de/software/rtpmidi.html)**, qui a le même fonctionnement que le "Réseau MIDI" de Mac.
 
-### **OSC**
+<h3 id="osc">OSC</h3>
 
 La grande force de **LGML** est également sont interactivité via le protocole OSC. On peut alors communiquer en OSC avec d’autres logiciels, comme [[Chataigne](http://benjamin.kuperberg.fr/chataigne/en)](http://benjamin.kuperberg.fr/chataigne/en), [[Blux](http://benjamin.kuperberg.fr/blux/en)](http://benjamin.kuperberg.fr/blux/en) ou tout autres logiciels communiquant de cette manière. Dans l’**Inspector** on peut modifier le port OSC d’entrée et de sortie de cette interface et choisir combien d’entrée et de sortie. 
 
@@ -208,7 +208,7 @@ La grande force de **LGML** est également sont interactivité via le protocole 
 <img width="506" alt="OSC_Interfaces" src="https://user-images.githubusercontent.com/61836797/175049057-ae63d5d5-7893-4d4d-aa2c-4b310db88c78.png">
 
 
-## Inspector (Éditeur de propriétés)
+<h2 id="inspector">Inspector (Éditeur de propriétés)</h2>
 
 <img width="343" alt="View inspector" src="https://user-images.githubusercontent.com/61836797/175049095-e4be46a8-c1f7-4a2e-be07-5a603c4fd3c7.jpg">
 
@@ -216,7 +216,7 @@ La grande force de **LGML** est également sont interactivité via le protocole 
 L'**inspector** est ton panneau principal de paramétrage, tu vas y passer un paquet de temps ! Toutes les propriété de chaque objet sélectionné est affiché en détails dans ce panneau. 
 Si tu sélectionnées un autre objet, alors l'affichage dans ce panneau changer pour montrer les propriétés de ce nouvel objet sélectionné.
 
-## Outliner
+<h2 id="outliner"> Outliner</h2>
 
 <img width="343" alt="Outliner" src="https://user-images.githubusercontent.com/61836797/175049226-18bf3ecb-0c4e-46a8-9d45-6414ec5aed41.jpg">
 
@@ -225,7 +225,7 @@ L’**Outliner** te permet d’accéder à l’arborescence de ta session **LGML
 
 Tu peux cliquer sur l’oeil à droite de chaque élément pour choisir s’il est visible ou non de l’extérieur du logiciel via OSC Querry.
 
-## Dashboard
+<h2 id="dashboard"> Dashboard</h2>
 
 Ce **Panel** te permet de créer un tableau de bord pour interagir facilement avec ta session. Tu peux placer et personnaliser tous les éléments; tu peux aussi créer autant de **Dashboard** que tu le souhaites. 
 
@@ -264,7 +264,7 @@ Pour ajouter un élement au Dashboard tu peux, sur la plupart des boutons/variab
 
 Pour personnaliser tes boutons (modifier la manière d’intéragir, le texte, les couleurs, ajouter des images…), clique sur un élement et modifie ses caractéristiques dans le **pannel** **inspector** 
 
-## Logger
+<h2 id="logger">Logger</h2>
 
 Le **Logger** est ton ami bavard. Il te donnera des infos sur tout ce qu'il se passe dans le logiciel :
 
@@ -273,7 +273,7 @@ Le **Logger** est ton ami bavard. Il te donnera des infos sur tout ce qu'il se p
 - Si quelque chose c'est bien ou mal passé
 - Les flux de communication entrants et sortants. (Preferences → OSC Remote Control → Log Incoming ou Log Outcoming)
 
-## Parrots
+<h2 id="parrots">Parrots</h2>
 
 Le **pannel** **parrots** est un enregistreur, un perroquet. Il te permet d’enregistrer l’évolution d’une valeur ou d’un objet dans le temps puis de la rejouer quand tu le souhaites. Cet outil est très pratique quand tu utilises du matériel à un instant T auquel tu n’auras pas accès pendant quelques temps; afin d’enregistrer son comportement dans LGML et de le rejouer plus tard.
 
@@ -296,16 +296,16 @@ Ensuite, dans l’**inspector :**
 - **Targets** : choix des éléments à enregistrer dans le record
 - **Records** : Liste des fichiers d’enregistrements
 
-## The Detective
+<h2 id="thedetective"> The Detective</h2>
 
 **The Detective** te permet de suivre l’évolution d’un paramètre dans le temps.
 
 clic droit sur un paramètre → **watch this with the detective**
 
-## Warnings
+<h2 id="warnings">Warnings</h2>
 
 Le panneau **Warning** rassemble toutes les erreurs détectées dans le logiciel comme des liens cassés, des serveurs OSC ou TCP mal initialisés, etc.
 
-## Help
+<h2 id="help">Help</h2>
 
 Ce panneau est un pense-bête idéal pour commencer, et t'affichera des informations et des raccourcis clavier sur l'élément que tu survoles avec la souris.
