@@ -5,6 +5,10 @@
 * **[💬 FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/FAQ)**
 * **[⚙️ Setting up](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Setting-up)** **(start here)**
 
+## Nodes
+
+* Audio
+  * Audio In
 
 ## 👨‍🎓️ Main
 
