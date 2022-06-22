@@ -28,7 +28,7 @@ Les **Panels** sont les différents tableaux de travail présents dans le logici
 
 - Pour afficher un **Panel**, il faut aller dans **(Menu → View)**, on y retrouve la liste des différents panels.
     
-<img width="263" alt="panels" src="https://user-images.githubusercontent.com/61836797/175047367-c0e7e3e4-66fe-40cb-adca-7670c715997f.png"
+<img width="263" alt="panels" src="https://user-images.githubusercontent.com/61836797/175047367-c0e7e3e4-66fe-40cb-adca-7670c715997f.png">
 
     
 - Pour supprimer un **panel**, tu peux cliquer sur la croix rouge à droite de son nom.
@@ -236,11 +236,29 @@ Ce **Panel** te permet de créer un tableau de bord pour interagir facilement av
 **Edit Mode** : te permet de passer du mode personnalisation de ton **Dashboard** au mode utilisation du **Dashboard** (clic sur les boutons, glisser les sliders…)
 **Snaping** : Active le magnétisme lorsque tu déplaces des objets pour faciliter les alignement
 
-**Les icones** en haut au milieu du **pannel** te permettent d’aligner plus facilement les objets et de zoomer plus ou moins
-
 **Liste Icones** 
 
-***(LISTER ET DECRIRE)***
+<img width="40" alt="icone dashboard 1" src="https://user-images.githubusercontent.com/107990569/175055165-a6833adb-b5df-4da6-b0c7-85e624733aec.png"> Aligne le côté gauche des éléments sur l'élément le plus à gauche
+
+<img width="40" alt="icone dashboard 2" src="https://user-images.githubusercontent.com/107990569/175056099-a19892b6-6f98-4cd3-9bd8-9ca5342b13aa.png"> Centre les éléments verticalement
+
+<img width="40" alt="icone dashboard 3" src="https://user-images.githubusercontent.com/107990569/175056119-f9fd5445-c1d2-4f4c-9567-120b8e7423e9.png"> Aligne le côté droit des éléments sur l'élément le plus à droite
+
+<img width="40" alt="icone dashboard 4" src="https://user-images.githubusercontent.com/107990569/175056142-543251d0-e2b1-4724-96e6-5b230bff52b3.png"> Aligne le haut des éléments sur l'élément le plus haut
+
+<img width="40" alt="icone dashboard 5" src="https://user-images.githubusercontent.com/107990569/175056181-9beb081d-f26c-4d92-a4f2-3b2765549468.png"> Centre les éléments horizontalement
+
+<img width="40" alt="icone dashboard 6" src="https://user-images.githubusercontent.com/107990569/175056211-235f8c00-669f-42d6-b9ab-5f8f93375c54.png"> Aligne le bas des éléments sur l'élément le plus bas
+
+<img width="40" alt="icone dashboard 7" src="https://user-images.githubusercontent.com/107990569/175056251-2d234bff-4db3-4476-9672-b00a5b36c257.png"> Réparti uniformément les éléments horizontalement
+
+<img width="40" alt="icone dashboard 8" src="https://user-images.githubusercontent.com/107990569/175056274-760adbfc-32f2-4a5c-8fd7-63c7f475f983.png"> Réparti uniformément les éléments verticalement
+
+<img width="40" alt="icone dashboard 9" src="https://user-images.githubusercontent.com/107990569/175056292-aba1b3da-7dfa-45a4-a9a5-51cdec89f9e4.png"> Active le magnétisme des éléments sur la grille
+
+<img width="40" alt="icone dashboard 10" src="https://user-images.githubusercontent.com/107990569/175056311-1eac5a38-1969-412a-bcf0-6b814cc459a9.png"> Affiche la grille magnétique
+
+<img width="90" alt="icone dashboard 11" src="https://user-images.githubusercontent.com/107990569/175056337-6943bb22-747d-41a4-b019-0e32eefa9960.png"> Modifie la taille des cellules de la grille magnétique
 
 Pour ajouter un élement au Dashboard tu peux, sur la plupart des boutons/variables du logiciel, faire (clic droit → send to dashboard → [Nom du dashboard])
 
