@@ -44,6 +44,27 @@
 
 ## View
 
-* **[⚙️ Layout](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
-* **[⚙️ Panel](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules)**
+* **[⚙️ Layout](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+* **[⚙️ Panels](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Nodes (List View)](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Nodes (2D View)](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Transport](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Presets](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Mappings](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Interfaces](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+    * **[⚙️ MIDI](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+    * **[⚙️ OSC](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Inspector (Editeur de propriétés)](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Outliner](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Dashboard](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Logger](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Parrots](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ The Detective](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Warnings](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+  * **[⚙️ Help](https://github.com/benkuper/LeGrandMechantLoop/wiki/View)**
+
+## Scripting
+## Crédits
+## Histoire
+## Licence
 
