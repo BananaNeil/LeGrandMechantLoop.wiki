@@ -216,3 +216,34 @@ Audio Analysis Inspector et Node
 - **Activity Treshold** : threshold de détection d’activité
 - **Pitch Detection Method** : méthode de détection de la hauteur (None, MPM, YIN)
 - **Keep Values** : garde en mémoire la valeur précédente quand rien n’est détecté
+
+## **MIDI**
+
+### MIDI IO
+
+**Node** permettant un interfaçage MIDI
+(DECRIRE + CHANGER IMAGE)
+
+<img width="598" alt="MidiIO_Node" src="https://user-images.githubusercontent.com/61836797/175044918-de2800d0-5a9b-4f8e-be3b-877e256126c3.png">
+
+### MIDI Looper
+
+**LGML** propose également un Looper MIDI fonctionnant de la même manière que l’**Audio Looper** tant au niveau de l’organisation que de l’interface mais bouclant des signaux midi. 
+
+<img width="378" alt="MidiLooper_Node" src="https://user-images.githubusercontent.com/61836797/175044971-65bcbf14-2d09-4d40-bfcd-4a78e7936219.png">
+
+## **Container**
+
+Le Container permet d’optimiser l’affichage et de créer ses propres **Nodes** personnalisés à partir des fonctions décrites précédemment. 
+
+<img width="261" alt="Container_Node" src="https://user-images.githubusercontent.com/61836797/175045003-e8e6ac65-b156-46d0-ab7e-cd30430206cd.png">
+
+
+Container Node
+
+Une fois le **Container** créé on peut cliquer sur le bouton bleu avec un clé afin d’accéder à son contenu. 
+
+<img width="496" alt="Containeer_Contenu" src="https://user-images.githubusercontent.com/61836797/175045033-c52c3e14-a40c-478f-a773-4f495ccb2d1f.png">
+
+
+Par exemple dans l’image ci-dessus on a créer une entrée et sortie audio. La sortie du **Container** sera l’**Audio Out**.
