@@ -1,7 +1,7 @@
 <html><body>
 <!--StartFragment--><h2 id="Philosophie">Philosophie</h2>
 <p>Le Grand Méchant Loop (LGML) est un logiciel musical dédié au Live Looping et au mixage sonore en direct. Créé pour les spectacles de la <a href="https://organic-orchestra.com/">Compagnie Organic Orchestra</a> , c’est un moteur audio léger,  multi-platform et libre, basé sur le framework en C++ : <a href="https://www.juce.com/">Juce</a>. Il est entièrement contrôlable en OSC et compatible avec les formats VST et AU de plugins audio.</p>
-<h2>Spécifications</h2>
+<h2 id="Specifications">Spécifications</h2>
 <p>Le logiciel à été créé avec la volonté d’être le plus ouvert possible en respectant certaines contraintes :</p>
 <ul>
 <li>Basse latence</li>
@@ -14,13 +14,13 @@
 <li>Quantisation métrée et libre</li>
 <li>Presetable</li>
 </ul>
-<h2>Environnement de travail</h2>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a004b9df-4b8f-40cf-a4af-37c8c55a3eff/LGML_Vue_generale.png" alt="LGML Vue générale.png"></p>
-<h1>Configuration générale</h1>
-<h2>Preferences</h2>
+<h2 id="environnement">Environnement de travail</h2>
+<![LGML_View_vue_gnrale](https://user-images.githubusercontent.com/61836797/175000361-0f69f44d-0898-4a06-bf40-9cad01532172.jpg)
+<h1 id="configuration">Configuration générale</h1>
+<h2 id="preferences">Preferences</h2>
 <p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fc397ece-584a-473a-9670-5c7ce00edf25/Preferences.png" alt="Preferences.png"></p>
 <p>Le menu de réglages des préférences est accessible via <strong>File</strong> → <strong>Preferences</strong> ou <strong>[cmd + ,]</strong>, il s’affiche alors dans l’<strong>inspector</strong>.</p>
-<h3>Startup and Update</h3>
+<h3 id="startup">Startup and Update</h3>
 <p><strong>Launch minimized :</strong> Lance <strong>LGML</strong> en arrière plan, accessible via la barre des taches</p>
 <p><strong>Allow Multiple Instances</strong> : Autorise plusieurs instances <strong>LGML</strong> à être ouvertes en même temps.</p>
 <p><strong>Check updates on startup :</strong> vérifie si de nouvelles mis à jour sont disponible au démarrage.</p>
@@ -30,11 +30,11 @@
 <p><strong>Load spécific .lgml on startup :</strong> Charge un projet désigné au démarrage. ****</p>
 <p><strong>File to load on startup :</strong> le projet désigné en question.</p>
 <p><strong>Auto reopen crashed files :</strong> réouverture automatique des crash.</p>
-<h3>Interface</h3>
+<h3 id="interface">Interface</h3>
 <p><strong>Close to system tray</strong> : si coché, fermer la fenêtre de <strong>LGML</strong> enlève l’affichage du logiciel mais le soft continue en tâche de fond, il se réaffiche en cliquant sur le logo accessible sur la barre des tâches.</p>
 <p><strong>Front size :</strong> Réglage de la police.</p>
 <p><strong>Help language :</strong> Langue de l’aide (complète en anglais - en devenir pour les autres choix)</p>
-<h3>Save and load</h3>
+<h3 id="save">Save and load</h3>
 <p><strong>Enable auto-save</strong> : Si coché un fichier de backup sera sauvegardé toutes les 5 minutes.</p>
 <p><strong>Auto-save count</strong> : Nombre de fichiers de backup en tampon.</p>
 <p><strong>Auto-save time</strong> : Nombre de minutes entre chaque sauvegarde de backup.</p>
@@ -42,16 +42,16 @@
 <p><strong>Enable Crash upload :</strong> Si coché, envoi un <strong>Crash log</strong> au développeur.</p>
 <p><strong>Test crash :</strong> Simule un crash test <strong>(attention)</strong></p>
 <p><strong>Save logs :</strong> si coché, créer un fichier contenant les informations du <strong>logger</strong></p>
-<h3>Editing</h3>
+<h3 id="editing">Editing</h3>
 <p><strong>Ask before removing items :</strong> Une confirmation sera demandée avant chaque suppression d’item.</p>
 <p><strong>Default easing :</strong>  Mode de transition par defaut lors de la création d’un nouveau point sur une courbe.</p>
-<h3>OSC remote control</h3>
+<h3 id="osc">OSC remote control</h3>
 <p>Permet d’activer ou non le contrôle de <strong>LGML</strong> de manière extérieure.</p>
 <p><strong>Local Port</strong> permet de régler le canal de communication.</p>
 <p><strong>Log Incoming</strong> et <strong>Log Outcoming</strong> permettent d’afficher les données entrantes et sortantes dans le <strong>Logger</strong>.</p>
-<h3>Key Mappings</h3>
+<h3 id="keymapping">Key Mappings</h3>
 <p>Cette fenêtre permet de modifier les raccourcis clavier, des données sont implémentées par défauts.</p>
-<h3>VST plug-in Paths</h3>
+<h3 id="vst">VST plug-in Paths</h3>
 <p>Permet de choisir les différentes sortes de <strong>plug-in</strong> acceptés dans <strong>LGML</strong>.</p>
 <p><strong>Rescan</strong> permet de chercher les différents <strong>VST</strong> dans un dossier désigné.</p>
 <h2>Project Settings…</h2>
