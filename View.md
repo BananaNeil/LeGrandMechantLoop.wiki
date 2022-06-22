@@ -296,7 +296,7 @@ Ensuite, dans l’**inspector :**
 - **Targets** : choix des éléments à enregistrer dans le record
 - **Records** : Liste des fichiers d’enregistrements
 
-<h2 id="thedetective"> The Detective</h2>
+<h2 id="detective"> The Detective</h2>
 
 **The Detective** te permet de suivre l’évolution d’un paramètre dans le temps.
 
