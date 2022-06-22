@@ -138,8 +138,6 @@ Le sampler permet d’échantillonner une source audio en éventements sonores n
 
 Une fonction simple de mixage est également mise à disposition, on y choisi le nombre d’entrée et de sortie. On peut ensuite choisir de muter les entrées ou les sorties (avec le toggle [Active]), ainsi que le gain de ces pistes. L’index permet de router une entrée vers les sorties. 
 
-<img width="188" alt="MIXER" src="https://user-images.githubusercontent.com/33526688/175064406-c1cf2b49-59aa-4371-aa60-060c52ed540c.png">
-
 <img width="213" alt="Mixer_Node" src="https://user-images.githubusercontent.com/61836797/175043623-92980ddf-9ca5-4e10-a6f6-4e80f62489fe.png">
 
 ### Spat
@@ -154,22 +152,14 @@ Dans la même philosophie que le mixer, **LGML** permet de spatialiser le son. O
 - **Circle Radius** : écartement des cercles
 - **Circle Angle** : rotation des cercles
     
-<img width="387" alt="Spat_Inspector" src="https://user-images.githubusercontent.com/61836797/175043882-bc07cad2-4b2c-4e99-9234-2f7b9a6e663e.png">
-
-    
-    Spat Inspector
-    
-<img width="538" alt="Spat_Node" src="https://user-images.githubusercontent.com/61836797/175043917-571fbb0c-73f6-4425-a0bc-a5439dfb891f.png">
-
-    
-    Spatialisation Node (Dual et Quadriphonie)
+<img width="608" alt="SPAT" src="https://user-images.githubusercontent.com/33526688/175064825-e4369df7-82e3-4bcb-b536-78a9d0d1a163.png">
     
 
 ### Audio Router
 
 Permet de router différentes entrées et différentes sorties ensemble avec différents groupes. 
 
-<img width="608" alt="AudioRouter_Node" src="https://user-images.githubusercontent.com/61836797/175043976-78c6bb7e-72c1-4f96-860f-58cd343bf6e5.png">
+<img width="239" alt="AUDIO ROUTER" src="https://user-images.githubusercontent.com/33526688/175064926-f4971f81-5548-446d-a0dc-cf9e195ac57c.png">
 
 
 Audio Router Inspector et Node
@@ -185,8 +175,7 @@ Audio Router Inspector et Node
 
 Permet d’enregistrer du son. On peut choisir d’enregistrer de manière synchroniser avec les différents événements du dispositif LGML. 
 
-<img width="535" alt="AudioRecorder_Node" src="https://user-images.githubusercontent.com/61836797/175044048-d076241c-83f7-4559-9913-a9e21e0dbc63.png">
-
+<img width="214" alt="AUDIO RECORDER" src="https://user-images.githubusercontent.com/33526688/175065025-94a7e25a-99c0-4f70-9852-0e50027e0225.png">
 
 Recorder Inspector et Node
 
@@ -203,8 +192,7 @@ Recorder Inspector et Node
 
 Permet d’analyser le son en entrée de plusieurs manières notamment en analyse fréquentielle avec une FFT. 
 
-<img width="554" alt="AudioAnalysis_Node" src="https://user-images.githubusercontent.com/61836797/175044069-bf66f268-1b26-428d-8a53-23be8fc0f25f.png">
-
+<img width="224" alt="AUDIO ANALISYS" src="https://user-images.githubusercontent.com/33526688/175065115-841b2d50-d7a3-4e63-bb59-0ae1fc5a00bf.png">
 
 Audio Analysis Inspector et Node
 
