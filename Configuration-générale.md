@@ -1,6 +1,6 @@
 # Configuration générale
 
-## Preferences
+<h2 id="preferences"> Preferences </h2>
 
 (Affichée dans l’**Inspector)**
 
@@ -9,7 +9,7 @@
 
 Le menu de réglages des préférences est accessible via **(Menu → File → Preferences)** ou **[cmd ,]**, il s’affiche alors dans l’**Inspector**.
 
-### Startup and Update
+<h3 id="startup"> Startup and Update </h3>
 
 - **Launch minimized :** Lance **LGML** en arrière plan, accessible via la barre des taches
 - **Allow Multiple Instances** : Autorise plusieurs instances **LGML** à être ouvertes en même temps.
@@ -21,7 +21,7 @@ Le menu de réglages des préférences est accessible via **(Menu → File → P
 - **File to load on startup :** le projet désigné en question.
 - **Auto reopen crashed files :** réouverture automatique des crash.
 
-### Interface
+<h3 id="interface"> Interface </h3>
 
 - **Close to system tray** : si coché, fermer la fenêtre de **LGML** enlève l’affichage du logiciel mais le soft continue en tâche de fond, il se réaffiche en cliquant sur le logo accessible sur la barre des tâches.
 - **Front size :** Réglage de la police.
