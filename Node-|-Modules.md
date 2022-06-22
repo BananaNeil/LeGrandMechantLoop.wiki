@@ -138,7 +138,7 @@ Le sampler permet d’échantillonner une source audio en éventements sonores n
 
 Une fonction simple de mixage est également mise à disposition, on y choisi le nombre d’entrée et de sortie. On peut ensuite choisir de muter les entrées ou les sorties (avec le toggle [Active]), ainsi que le gain de ces pistes. L’index permet de router une entrée vers les sorties. 
 
-<img width="525" alt="Mixer_Inspector" src="https://user-images.githubusercontent.com/61836797/175043576-a3dff906-f285-4af6-9102-9f92b10f3960.png">
+<img width="188" alt="MIXER" src="https://user-images.githubusercontent.com/33526688/175064406-c1cf2b49-59aa-4371-aa60-060c52ed540c.png">
 
 <img width="213" alt="Mixer_Node" src="https://user-images.githubusercontent.com/61836797/175043623-92980ddf-9ca5-4e10-a6f6-4e80f62489fe.png">
 
