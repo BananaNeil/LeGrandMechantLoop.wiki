@@ -1,7 +1,7 @@
 ## 👨‍🏫 Base
 
-* **[🏡 Home](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home)**
-* **[🔧 Configuration](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Configuration)**
+* **[🏡 Pour commencer](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home)**
+  * **[🔧 Philosophie](https://github.com/benkuper/LeGrandMechantLoop/wiki/Home#Philosophie)**
 * **[💬 FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/FAQ)**
 * **[⚙️ Setting up](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Setting-up)** **(start here)**
 
