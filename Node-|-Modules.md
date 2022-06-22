@@ -17,7 +17,7 @@ En selectionnant un câble, dans l’**Inspector** on peut router le signal à l
 
 Modules d’entrée de son, nombre de canaux d’entrée définissable par l’utilisateurice et un canal de sortie. Plusieurs paramètres sont également disponibles, le volume, l’activité (active ou non) et l’affichage du niveau (**RMS**). Le son analogique entre forcément par ce **node**.
 
-<img width="641" alt="AudioIn_Node" src="https://user-images.githubusercontent.com/61836797/175043094-4f4adff1-7a89-41ca-9246-6241e54b59fe.png">
+<img width="164" alt="Audio In" src="https://user-images.githubusercontent.com/33526688/175060935-83aed727-3b73-40d2-b352-dcaa35636c1b.png">
 
 - **Gain** : gère le gain audio ;
 - **Active** : active ou désactive l’audio ;
@@ -25,8 +25,7 @@ Modules d’entrée de son, nombre de canaux d’entrée définissable par l’u
 
 ### Audio Output
 
-<img width="634" alt="AudioOut_Node" src="https://user-images.githubusercontent.com/61836797/175043145-3083a9a6-283b-48aa-bfee-e2271b81ea4d.png">
-
+<img width="149" alt="Audio Out" src="https://user-images.githubusercontent.com/33526688/175061137-c808c2c8-204b-4b61-b4ed-c85425ef2f07.png">
 
 Très similaire au module d’entrée mais avec les sorties.
 Les paramètres sont également les mêmes. Le son analogique sort forcément du logiciel par ce **Node**.
