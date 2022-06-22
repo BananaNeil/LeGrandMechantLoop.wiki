@@ -122,3 +122,41 @@ En général, dans le logiciel, il est bon d'essayer de faire un clic droit pour
 Des raccourcis par défaut sont définis dans LGML. Tu peux y accéder et les personnaliser à tout moment dans **(Menu → File → Preference)** puis **Key Mapping** dans l’**Inspector**
 
 Pour renommer un objet/module/preset : double cliques sur son nom
+
+<html>
+<body>
+<!--StartFragment--><h1></h1>
+<h1></h1>
+
+
+Raccourci | Description
+-- | --
+(Ctrl or ⌘) + N | Créer un nouveau fichier
+(Ctrl or ⌘) + O | Ouvrir un fichier
+(Ctrl or ⌘) + Shift + O | Ouvrir le dernier fichier ouvert
+(Ctrl or ⌘) + S | Sauvegarder
+(Ctrl or ⌘) + Shift + S | Sauvegarder sous
+(Ctrl or ⌘) + A | Tout sélectionner
+(Ctrl or ⌘) + C | Copier
+(Ctrl or ⌘) + X | Couper
+(Ctrl or ⌘) + V | Coller
+(Ctrl or ⌘) + D | Duppliquer
+Suppr ou Retour Arrière | Supprimer
+(Ctrl or ⌘) + E | Basculer en mode Edit du Dashboard
+(Ctrl or ⌘) + , | Accéder au Preferences
+(Ctrl or ⌘) + ; | Accéder au Project Setting
+F11 | Plein écran
+Flèche du haut | Sélectionner objet précédant
+Flèche du bas | Sélectionner objet suivant
+(Ctrl or ⌘) + Z | Annuler
+(Ctrl or ⌘) + Y ou (Ctrl or ⌘) + shift + Z | Refaire
+(Ctrl or ⌘) + Q | Quitter l’application
+(Ctrl or ⌘) + alt + S | Sauvegarder le preset actuel
+(Ctrl or ⌘) + alt + L | Charger le preset actuel
+Barre espace | Play / Pause Transport
+  |  
+
+
+<!--EndFragment-->
+</body>
+</html>
