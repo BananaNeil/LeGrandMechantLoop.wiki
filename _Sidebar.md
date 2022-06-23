@@ -42,7 +42,7 @@
   * **[⚙️ MIDI Looper](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules#midilooper)**
 * **[⚙️ Container](https://github.com/benkuper/LeGrandMechantLoop/wiki/Node-%7C-Modules#container)**
 
-## View
+## 👀 View
 
 * **[⚙️ Layout](https://github.com/benkuper/LeGrandMechantLoop/wiki/View#layout)**
 * **[⚙️ Panels](https://github.com/benkuper/LeGrandMechantLoop/wiki/View#panels)**
