@@ -1,11 +1,11 @@
-# Histoire
+# History
 
-Les loopers de la Cie ont été développés dès 2008 à l’initiative de Ezra au sein pour la création Bionic Orchestra sous le nom de “Bloop” avec les contributions de Robert Le Magnifique, Taprik, Cyril Laurier, Amaury Hazan, Arnaud Bannais et bien d’autres. 
+The loopers of the company were developed in 2008 on the initiative of Ezra within for the creation Bionic Orchestra under the name of "Bloop" with the contributions of Robert Le Magnifique, Taprik, Cyril Laurier, Amaury Hazan, Arnaud Bannais and many others.
 
-A cette époque, les solutions hardware étaient très limitées en nombre de pistes, n’offraient pas de possibilité de multiples utilisateurs synchronisés, d’effets ou de spatialisation.  Ableton n’offrait pas de looper ni de pont Max4Live, cependant, un patch de Taprik permettait de contrôler l’enregistrement et la suppression des clips avec des contrôles souris et clavier depuis Max. 
+At that time, hardware solutions were very limited in number of tracks, did not offer the possibility of multiple synchronized users, effects or spatialization. Ableton didn't offer a Max4Live looper or bridge, however, a patch from Taprik made it possible to control clip recording and deleting with mouse and keyboard controls from within Max.
 
-Avec l’arrivée du Looper dans Ableton 8 puis de Max4Live dans Live 9, Bloop est devenu un puissant système de looping, multiutilisateur, spatialisé. Cependant le maintient de très gros patch Max étant laborieux et Ableton étant un logiciel propriétaire gourmand en ressources, nous avons décidé de créer un looper depuis zero nommé Le Grand Méchant Loop. 
+With the arrival of the Looper in Ableton 8 then of Max4Live in Live 9, Bloop has become a powerful, multi-user, spatialized looping system. However, maintaining very large Max patches being laborious and Ableton being resource-intensive proprietary software, we decided to create a looper from scratch called Le Grand Méchant Loop.
 
-LGML naît ainsi en 2016 sur des specifications d’Ezra par les contribution de Martin Hermant, Ben Kuperberg, pour les création Chrone, Time Laps et Oniri. 
+LGML was thus born in 2016 on Ezra specifications by the contributions of Martin Hermant, Ben Kuperberg, for the creations Chrone, Time Laps and Oniri.
 
-En 2020 une deuxième version est créée par Ben Kuper sur la base de Organic UI qui est la base de developpement des logiciels “Chataigne, Blux, Bento”. C’est la version actuellement maintenue et à laquelle nous souhaitons une longue vie!
+In 2020 a second version is created by Ben Kuper on the basis of Organic UI which is the basis for the development of the “Chataigne, Blux, Bento” software. This is the version currently maintained and to which we wish a long life!

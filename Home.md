@@ -1,34 +1,32 @@
-# Pour commencer
+# To start
 
-<h2 id=philosophie> Philosophie</h2>
+<h2 id=philosophy> Philosophy</h2>
 
 Source: https://prograide.com/pregunta/5868/comment-creer-un-lien-vers-une-ancre-nommee-dans-multimarkdown
 
-**Le Grand Méchant Loop** (**LGML**) est un logiciel musical dédié au Live Looping et au mixage sonore en direct. 
-Créé pour les spectacles de la [[Compagnie Organic Orchestra](https://organic-orchestra.com/)](https://organic-orchestra.com/) , c’est un moteur audio léger,  multi-plateforme et libre, basé sur le framework en C++ : [[Juce](https://www.juce.com/)](https://www.juce.com/). 
+**Le Grand Méchant Loop** (**LGML**) is a music software dedicated to Live Looping and live sound mixing.
+Created for the [[Company Organic Orchestra](https://organic-orchestra.com/)](https://organic-orchestra.com/) shows, it is a lightweight, cross-platform and free, based on the C++ framework: [[Juce](https://www.juce.com/)](https://www.juce.com/).
 
-<h2 id=specifications> Spécifications </h2>
+<h2 id=specifications> Specifications </h2>
 
-Le logiciel à été créé avec la volonté d’être le plus ouvert possible en respectant certaines contraintes : 
+The software was created with the desire to be as open as possible while respecting certain constraints:
 
-- Basse latence
-- Multi-plateformes (OSX, Linux, Windows, Raspbery)
-- Multiutilisateurs
-- Compatible VST, AU
-- Entièrement contrôlable en OSC, MIDI et via des scripts
-- Possibilité de fonctionnement “headless” (sans interface graphique)
-- Quantisation métrée et libre
+- Low latency
+- Cross-platform (OSX, Linux, Windows, Raspbery)
+- Multiusers
+- VST, AU compatible
+- Fully controllable in OSC, MIDI and via scripts
+- Possibility of “headless” operation (without graphical interface)
+- Metered and free quantization
 - Presettable
 
-<h2 id="environnement" Environnement de travail </h2>
+<h2 id="environment" Working environment </h2>
 
-<img width="1440" alt="LGML Vue générale (1)" src="https://user-images.githubusercontent.com/61836797/175036341-d552fac2-6abf-4d7c-a6af-f5e7604510fd.png">
+<img width="1440" alt="LGML Overview (1)" src="https://user-images.githubusercontent.com/61836797/175036341-d552fac2-6abf-4d7c-a6af-f5e7604510fd.png">
 
-Ci-dessus, un exemple de session sur **LGML**.
+Above is an example session on **LGML**.
 
-- Dans le cadre Violet en haut à gauche, c’est le **Menu principal**.
-- Dans le cadre Jaune, la version de **LGML** utilisé est indiqué, ainsi que le nom du projet actuel.
-- Dans le cadre Orange, on retrouve le pourcentage d’utilisation du CPU. Le CPU c’est le cerveau de l’ordinateur, plus le pourcentage est elevé, plus l’ordinateur aura du mal à travailler. Pour palier à une trop grande consomation de CPU, tu peux baisser la mémoire tampon de ton projet. (voir **Project Settings → Audio Settings → Audio Buffer Size)**
-- Les cadres verts entourent différents **Panels** disponible sur **LGML**, ce sont les zones de travail du logiciel. Mais attention, tout ces **Panels** sont deplacable et modulables, c’est donc juste un exemple de disposition du logiciel
-
-.
+- In the Purple frame at the top left, this is the **Main menu**.
+- In the yellow box, the version of **LGML** used is indicated, as well as the name of the current project.
+- In the Orange frame, we find the percentage of CPU usage. The CPU is the brain of the computer, the higher the percentage, the more difficult it will be for the computer to work. To compensate for too much CPU consumption, you can lower the buffer memory of your project. (see **Project Settings → Audio Settings → Audio Buffer Size)**
+- The green frames surround different **Panels** available on **LGML**, these are the working areas of the software. But beware, all these **Panels** are movable and modular, so this is just an example of the software layout
